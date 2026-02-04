@@ -1,0 +1,94 @@
+/* Reset */
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Page background */
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+/* Screen container */
+.screen {
+  text-align: center;
+  padding: 30px;
+}
+
+/* Hide screens */
+.hidden {
+  display: none;
+}
+
+/* Buttons container */
+.buttons {
+  margin-top: 20px;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+/* Buttons */
+button {
+  padding: 15px 30px;
+  font-size: 18px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+/* Yes button */
+#yes-btn {
+  background: #ffebf0;
+  color: #ff3b6f;
+}
+
+/* No button */
+#no-btn {
+  background: #ffffff30;
+  color: white;
+}
+
+/* Gift buttons */
+#gift1-btn,
+#gift2-btn {
+  background: #ffffff40;
+  color: white;
+}
+
+/* Hover effect */
+button:hover {
+  transform: scale(1.1);
+}
+
+/* Smooth screen fade */
+.screen {
+  animation: fadeIn 0.6s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+#yes-btn {
+  box-shadow: 0 0 15px rgba(255, 59, 111, 0.6);
+}
+#clue-text {
+  font-size: 18px;
+  line-height: 1.6;
+  margin-top: 20px;
+  white-space: pre-line;
+}
